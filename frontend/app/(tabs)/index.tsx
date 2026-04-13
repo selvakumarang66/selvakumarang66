@@ -123,7 +123,7 @@ export default function Dashboard() {
         showsVerticalScrollIndicator={false}
       >
         {/* Header */}
-        <Text testID="dashboard-title" style={styles.header}>Farm Money Tracker</Text>
+        <Text testID="dashboard-title" style={styles.header}>Jayanthi Farm Manager</Text>
 
         {/* Balance Card */}
         <View testID="balance-card" style={styles.balanceCard}>

@@ -300,7 +300,7 @@ async def get_categories():
 
 @api_router.get("/")
 async def root():
-    return {"message": "Farm Money Tracker API"}
+    return {"message": "Jayanthi Farm Manager API"}
 
 
 app.include_router(api_router)
