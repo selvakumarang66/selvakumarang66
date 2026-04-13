@@ -1,0 +1,117 @@
+{
+  "theme": "Light",
+  "archetype": "1 (Organic & Earthy)",
+  "rationale": "Trust, warmth, and a connection to nature. Earthy tones reduce the clinical feel of standard finance apps, making it approachable for farm tracking.",
+  "typography": {
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Manrope"
+    },
+    "hierarchy": {
+      "h1": "text-4xl font-bold tracking-tight text-text_primary leading-tight",
+      "h2": "text-2xl font-semibold tracking-tight text-text_primary leading-snug",
+      "h3": "text-xl font-medium text-text_primary",
+      "body": "text-base text-text_secondary leading-relaxed",
+      "label": "text-sm font-medium text-text_primary mb-2 block",
+      "overline": "text-xs tracking-[0.2em] uppercase font-bold text-primary/70",
+      "caption": "text-sm text-text_secondary"
+    }
+  },
+  "colors": {
+    "background": "#F7F5F0",
+    "surface": "#FFFFFF",
+    "primary": "#2C5E3B",
+    "primary_foreground": "#FFFFFF",
+    "secondary": "#E07A5F",
+    "secondary_foreground": "#FFFFFF",
+    "accent": "#4A7B59",
+    "text_primary": "#1A1C19",
+    "text_secondary": "#5C635A",
+    "border": "#E3E0D8",
+    "success": "#3B8262",
+    "warning": "#E07A5F",
+    "danger": "#D9423E"
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous spacing and large touch targets (mobile-first approach).",
+    "container": "w-full max-w-md mx-auto min-h-screen bg-[#F7F5F0] relative pb-24 overflow-x-hidden",
+    "card": "bg-white rounded-[24px] p-6 shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-[#E3E0D8]",
+    "button_primary": "w-full h-14 bg-[#2C5E3B] text-white rounded-xl text-lg font-medium transition-transform active:scale-[0.98] flex items-center justify-center",
+    "button_secondary": "w-full h-14 bg-white border-2 border-[#E3E0D8] text-[#1A1C19] rounded-xl text-lg font-medium transition-transform active:scale-[0.98] flex items-center justify-center",
+    "input_field": "w-full h-14 bg-white border border-[#E3E0D8] rounded-xl px-4 text-base focus:ring-2 focus:ring-[#2C5E3B]/20 focus:border-[#2C5E3B] outline-none"
+  },
+  "components": {
+    "navigation": {
+      "type": "Bottom Navigation Bar",
+      "styles": "fixed bottom-0 w-full max-w-md mx-auto bg-white/90 backdrop-blur-xl border-t border-[#E3E0D8] h-20 flex justify-around items-center px-2 z-50 rounded-t-[24px] shadow-[0_-4px_20px_rgba(0,0,0,0.03)]",
+      "items": ["Home", "Income", "Expense", "Insights"]
+    },
+    "dashboard": {
+      "balance_card": "bg-[#2C5E3B] text-white rounded-[24px] p-8 shadow-lg relative overflow-hidden",
+      "summary_grid": "grid grid-cols-2 gap-4 mt-6",
+      "income_widget": "bg-white p-5 rounded-[20px] border border-[#E3E0D8] flex flex-col items-start gap-2",
+      "expense_widget": "bg-white p-5 rounded-[20px] border border-[#E3E0D8] flex flex-col items-start gap-2"
+    },
+    "forms": {
+      "structure": "Vertical stack (flex-col gap-6). Labels should be prominent. Use native-feeling bottom sheets or full-screen minimal pages for Add Income/Expense.",
+      "toggles": "For Fixed/Random expense toggle, use a segmented control pattern (two large buttons side-by-side) rather than a small switch, for better touch accessibility."
+    },
+    "icons": {
+      "library": "lucide-react",
+      "usage": "Use stroke-width 2 for clean, legible icons."
+    }
+  },
+  "interaction_and_motion": {
+    "touch_feedback": "All interactive elements MUST have an active state (active:opacity-80 active:scale-95).",
+    "transitions": "Use Framer Motion for page transitions (slide up or fade in) if feasible, otherwise rely on smooth CSS transitions."
+  },
+  "domain_specific_rules": {
+    "currency": "INR (₹) formatted properly (e.g. ₹ 1,50,000)",
+    "expense_categories": [
+      "Salary for Murthy",
+      "Salary for Military",
+      "Labour for weeding/ploughing/lining/maintenance",
+      "EB bill",
+      "Fertilisers",
+      "Labour for spray",
+      "Tea and snacks",
+      "Petrol for vehicle",
+      "Diesel for machineries",
+      "Others"
+    ],
+    "income_sources": [
+      "Investment from Jayanthi Selvakumaran",
+      "Sale of agricultural products",
+      "Lease for arecanut trees",
+      "Lease for coconut trees",
+      "Others"
+    ],
+    "features": [
+      "Dashboard: Current balance, Income, Expense, Recent entries",
+      "Add Expense: Amount, Category dropdown, Fixed/Random toggle, Date, Note",
+      "Add Income: Amount, Source dropdown, Date, Note",
+      "Insights/Reports: Category-wise spending summary, Waste warnings (if certain categories spike), Savings tips"
+    ]
+  },
+  "media": {
+    "image_urls": {
+      "hero_background": {
+        "url": "https://images.unsplash.com/photo-1758390286386-87c9d78cf9be?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwyfHxsdXNoJTIwZ3JlZW4lMjBmYXJtJTIwSW5kaWFufGVufDB8fHx8MTc3NjA5MjkyN3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Lush green tea plantation - Use as a very subtle background for the balance card with opacity-20 and mix-blend-overlay."
+      },
+      "empty_state": {
+        "url": "https://images.unsplash.com/photo-1774695474756-d1eddcd90d6e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxsdXNoJTIwZ3JlZW4lMjBmYXJtJTIwSW5kaWFufGVufDB8fHx8MTc3NjA5MjkyN3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Green fields and village - Use for 'No expenses yet' or 'Insights' banner."
+      }
+    }
+  },
+  "testing": {
+    "data_testid": "MANDATORY on all buttons, form inputs, navigation items, and data summary cards."
+  },
+  "instructions_to_main_agent": [
+    "Build a mobile-first web app using the layout container specified in 'layout_and_spacing.container'. Do NOT make a desktop layout that stretches horizontally.",
+    "Use standard Shadcn components but heavily override their borders, border-radii, and heights to match the large, rounded, touch-friendly specifications.",
+    "Do NOT use 'Inter' font. Import and configure 'Outfit' for headings and 'Manrope' for body.",
+    "Ensure 'data-testid' is present on every interactive element."
+  ]
+}
